@@ -2,7 +2,7 @@
 
 This is a project meant specifically for self taught developers who did not have the benefit of a Computer Science education. As the name implies, a basic understanding of C# is assumed, and all code implementations and examples are in C#.
 
-## Why Yet Another Data Structures And Algorithms Course?
+## Why Yet Another DSA Course?
 ### The Problems
 1. **The Self Taught Developer's Trap**: As a self taught developer myself, I know that a commonly taken path is that once an you have learnt **flow control**, and mastered **arrays** (or in C# their analogs as well such as  *ILists* and *IEnumerable*. Throughout this text, though not exactly the same, I'll use *List* and *Array* interchangeably to refer to all *ILists* and *IEnumerables*), and you begin to writing increasingly complex code (that actually works!), then all further learning into the background of the field of computer programming is forgotten in preference to getting down and dirty.
 
